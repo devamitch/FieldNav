@@ -1,0 +1,30 @@
+# Reference CI/CD Pipeline for FieldNav Mini (Git + Automated Testing + APK Build)
+name: FieldNav Android CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Run Kotlin & Geospatial JVM Unit Tests
+        run: ./gradlew :app:testDebugUnitTest
+
+      - name: Run Python Algorithm Prototype Sanity Check
+        run: python3 docs/python_prototypes/fieldnav_algorithms.py
+
+      - name: Build Debug APK
+        run: ./gradlew assembleDebug

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">FieldNav Mini</string>
+    <string name="nav_navigation">Navigate</string>
+    <string name="nav_fields">Fields</string>
+    <string name="nav_vehicles">Vehicles</string>
+    <string name="nav_tracks">Tracks</string>
+    <string name="nav_route_lab">Route Lab</string>
+    <string name="nav_settings">Settings</string>
+    <string name="gps_mode_simulator">Simulator</string>
+    <string name="gps_mode_device">Device GPS</string>
+    <string name="action_select_field">Field</string>
+    <string name="action_set_a">Set A</string>
+    <string name="action_set_b">Set B</string>
+    <string name="action_generate_guidance">Guidance</string>
+    <string name="action_simulate">Simulate</string>
+    <string name="action_device_gps">Device GPS</string>
+    <string name="action_start_rec">Record</string>
+    <string name="action_pause_rec">Pause Rec</string>
+    <string name="action_resume_rec">Resume Rec</string>
+    <string name="action_save_track">Save Track</string>
+    <string name="action_reset">Reset</string>
+</resources>

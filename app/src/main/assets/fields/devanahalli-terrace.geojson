@@ -1,0 +1,32 @@
+{
+  "type": "FeatureCollection",
+  "name": "devanahalli_terrace_block",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "bengaluru-demo-field-02",
+      "properties": {
+        "field_id": "bengaluru-demo-field-02",
+        "name": "Devanahalli East Terrace",
+        "region": "Bengaluru Rural, Karnataka, India",
+        "crop": "Maize",
+        "soil_type": "Clay Loam",
+        "area_ha": "3.15",
+        "source": "synthetic-wgs84-demo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.60220, 13.14020],
+            [77.60410, 13.14035],
+            [77.60430, 13.14145],
+            [77.60330, 13.14180],
+            [77.60205, 13.14155],
+            [77.60220, 13.14020]
+          ]
+        ]
+      }
+    }
+  ]
+}

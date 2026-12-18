@@ -1,0 +1,31 @@
+{
+  "type": "FeatureCollection",
+  "name": "yelahanka_research_block",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "bengaluru-demo-field-01",
+      "properties": {
+        "field_id": "bengaluru-demo-field-01",
+        "name": "Yelahanka Research Block",
+        "region": "Bengaluru North, Karnataka, India",
+        "crop": "Ragi / Finger Millet",
+        "soil_type": "Red Sandy Loam",
+        "area_ha": "4.02",
+        "source": "synthetic-wgs84-demo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.59885, 13.13928],
+            [77.60115, 13.13945],
+            [77.60103, 13.14089],
+            [77.59873, 13.14072],
+            [77.59885, 13.13928]
+          ]
+        ]
+      }
+    }
+  ]
+}

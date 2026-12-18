@@ -1,0 +1,6 @@
+{
+  "name": "FieldNav Mini",
+  "description": "Precision agricultural tractor navigation, AB parallel guidance, live GPS tracking, and Dijkstra/A* route lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

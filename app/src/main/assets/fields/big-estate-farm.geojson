@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "name": "rajanukunte_commercial_estate",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "bengaluru-big-estate-03",
+      "properties": {
+        "field_id": "bengaluru-big-estate-03",
+        "name": "Rajanukunte Commercial Estate",
+        "region": "Bengaluru Rural, Karnataka, India",
+        "crop": "Maize / Sweet Corn",
+        "soil_type": "Deep Loamy Clay",
+        "irrigation": "Drip + Borewell Pivot",
+        "isobus_partfield_id": "PFD-301",
+        "source": "synthetic-large-farm-demo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.59000, 13.15000],
+            [77.59320, 13.15015],
+            [77.59510, 13.15080],
+            [77.59525, 13.15280],
+            [77.59440, 13.15440],
+            [77.59180, 13.15460],
+            [77.58980, 13.15390],
+            [77.58955, 13.15160],
+            [77.59000, 13.15000]
+          ]
+        ]
+      }
+    }
+  ]
+}
